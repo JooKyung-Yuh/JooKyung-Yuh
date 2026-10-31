@@ -4,6 +4,13 @@ M.S./Ph.D. student in Computer Science & Engineering at Korea University.
 
 Currently working on System 2 ML. Broadly interested in ML/DL theory.
 
+### Publications
+
+- **Bayesian Model Discovery with Language Models: Closing the Loop between Hypotheses and Experiments**<br>
+  JooKyung Yuh, Byungmin Park, Eunseo Choi, Jinheon Baek, Junmo Cho, Kyu Hyun Choi, Sung Ju Hwang, Kyong Hwan Jin, Hae Beom Lee<br>
+  *arXiv preprint, 2026*<br>
+  [[Paper]](https://arxiv.org/abs/2610.25747) [[Code]](https://github.com/JooKyung-Yuh/bayesian-model-discovery)
+
 ### Tech Stack
 
 **Languages**
